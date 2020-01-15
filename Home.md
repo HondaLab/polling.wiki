@@ -9,4 +9,5 @@ An example to realize socket communication between programs is shown in followin
 
 We use three files of the Python code, socket[xx].py, send_[yy].py and recv_[zz].py.
 [xx] describes versin number of the common code in which IP address (ADDR), PORT and UDP class are defined.
-Both [yy] and [zz] mean also version of these programs for example 'sample'. 
+Both [yy] and [zz] mean also version of these programs for example 'exasample'.
+These version number (or name) should be changed for new version to making code for your pourpose.  
