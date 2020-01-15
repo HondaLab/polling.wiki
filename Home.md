@@ -1,13 +1,14 @@
 
 
-An example to realize socket communication between programs is shown in followin figure.
+A construction of some codes in this repository is shown in following figure.
+This is an example to realize socket communication between programs 
 
 ![corabo2](https://github.com/HondaLab/polling/blob/master/Socket.png)
 
 We use three files of the Python code, socket[xx].py, send_[yy].py and recv_[zz].py.
-[xx] describes versin number of the common code in which IP address (ADDR), PORT and UDP class are defined.
+[xx] describes version number of the common code in which IP address (ADDR), PORT and UDP class are defined.
 Both [yy] and [zz] mean also version of these programs.
-These version number (or name) should be changed for new version to making code for your pourpose.  
+These version number (or name) should be changed for new version to making code for your purpose.  
 
 'ADDR' is a IP address or host name defined in /etc/host.
 This ADDR should be address for a machine of receiving socket data.
