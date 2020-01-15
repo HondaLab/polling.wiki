@@ -6,3 +6,7 @@ Read ["Readme"](https://github.com/HondaLab/polling/blob/master/README.md) as an
 
 An example to realize socket communication between programs is shown in followin figure.
 ![corabo2](https://github.com/HondaLab/polling/blob/master/Socket.png)
+
+We use three files of the Python code, socket[xx].py, send_[yy].py and recv_[zz].py.
+[xx] describes versin number of the common code in which IP address (ADDR), PORT and UDP class are defined.
+Both [yy] and [zz] mean also version of these programs for example 'sample'. 
