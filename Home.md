@@ -3,8 +3,7 @@
 A construction of some codes in this repository is shown in following figure.
 This is an example to realize socket communication between programs 
 
-![corabo2](https://github.com/HondaLab/polling/blob/master/Socket.png)
-<img src="https://github.com/HondaLab/polling/blob/master/Socket.png" width=300px>
+<img src="https://github.com/HondaLab/polling/blob/master/Socket.png" width=600px>
 
 We use three files of the Python code, socket[xx].py, send_[yy].py and recv_[zz].py.
 [xx] describes version number of the common code in which IP address (ADDR), PORT and UDP class are defined.
